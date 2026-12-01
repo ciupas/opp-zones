@@ -1,6 +1,6 @@
 {
   "version": "2.1",
-  "updated": "2026-11-09",
+  "updated": "2026-12-01",
   "source": "OPP: naodcinku.pl | Kamery: OpenStreetMap (Overpass)",
   "total_zones": 55,
   "zones": [
@@ -26941,7 +26941,19 @@
       "operator": "",
       "_osm_id": 9904846679,
       "_source": "OpenStreetMap"
+    },
+    {
+      "id": "CAM_14437278251",
+      "lat": 49.9948923,
+      "lon": 20.8441232,
+      "limit": 50,
+      "direction": null,
+      "enforcement": "maxspeed",
+      "ref": "PLD.2.124",
+      "operator": "CANARD",
+      "_osm_id": 14437278251,
+      "_source": "OpenStreetMap"
     }
   ],
-  "total_cameras": 2153
+  "total_cameras": 2154
 }
